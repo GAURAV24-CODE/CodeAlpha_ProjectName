@@ -1,6 +1,6 @@
 # 🚗 Car Price Prediction
 
-An end-to-end machine learning project for estimating the selling price of used cars from vehicle characteristics. The project includes exploratory analysis, a trained regression model, and an interactive Streamlit application.
+An end-to-end machine learning project for estimating the selling price of used cars  vehicle characteristics. The project includes exploratory analysis, a trained regression model, and an interactive Streamlit application.
 
 ## 🎯 Project Objective
 
