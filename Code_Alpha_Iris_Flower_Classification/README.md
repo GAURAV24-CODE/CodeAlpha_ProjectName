@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+<<<<<< HEAD
 # 🌸 Iris Flower Classification | CodeAlpha Data Science Internshipppss
 
 ## 📌 Project Overview
