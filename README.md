@@ -8,7 +8,7 @@ This repository contains the I completed during my internship, demonstrating my 
 
 # 📂 Projects
 
-## 🌸 1. Iris Flower Classificationds
+## 🌸 1. Iris Flower Classificationd
 
 ### 📌 Overview 
 A Machine Learning project that predicts the speci
