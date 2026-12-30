@@ -6,8 +6,7 @@ This repository contains the I completed during my internship, demonstrating my 
 
 ---
 
-# 📂 Projects
-
+# 📂 Projec
 ## 🌸 1. Iris Flower Classificationd
 
 ### 📌 Overview 
